@@ -1,0 +1,2 @@
+# comandos
+all in one 
